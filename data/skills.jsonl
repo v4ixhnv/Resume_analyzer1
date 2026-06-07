@@ -1,0 +1,46 @@
+{"label": "SKILL", "pattern": [{"LOWER": "python"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "fastapi"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "fast"}, {"LOWER": "api"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "web"}, {"LOWER": "development"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "spacy"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "sql"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "java"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "javascript"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "react"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "aws"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "docker"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "kubernetes"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "linux"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "git"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "pytest"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "streamlit"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "machine"}, {"LOWER": "learning"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "artificial"}, {"LOWER": "intelligence"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "nlp"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "pymupdf"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "pandas"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "numpy"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "scikit-learn"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "c++"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "c#"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "go"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "rust"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "scala"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "django"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "flask"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "pytorch"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "tensorflow"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "excel"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "tableau"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "power"}, {"LOWER": "bi"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "powerbi"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "sas"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "r"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "matlab"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "sap"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "salesforce"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "spss"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "data"}, {"LOWER": "analysis"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "data"}, {"LOWER": "governance"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "technical"}, {"LOWER": "writing"}]}
+{"label": "SKILL", "pattern": [{"LOWER": "project"}, {"LOWER": "management"}]}
